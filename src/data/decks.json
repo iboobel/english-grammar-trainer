@@ -1,0 +1,287 @@
+[
+  {
+    "id": "it",
+    "title": "IT work",
+    "subtitleUk": "Робота й інциденти",
+    "cards": [
+      {
+        "id": "it-outage",
+        "word": "outage",
+        "ipa": "/ˈaʊtɪdʒ/",
+        "pos": "іменник",
+        "example": "The outage must have started just after midnight.",
+        "uk": "збій, період недоступності сервісу",
+        "collocation": "a major outage",
+        "exampleUk": "Збій, мабуть, почався одразу після півночі.",
+        "collocationUk": "масштабний збій"
+      },
+      {
+        "id": "it-workaround",
+        "word": "workaround",
+        "ipa": "/ˈwɜːkəraʊnd/",
+        "pos": "іменник",
+        "example": "If we had more time, we would fix it properly instead of using a workaround.",
+        "uk": "обхідне рішення",
+        "collocation": "a temporary workaround",
+        "exampleUk": "Якби ми мали більше часу, то виправили б це як слід, а не обхідним рішенням.",
+        "collocationUk": "тимчасове обхідне рішення"
+      },
+      {
+        "id": "it-bottleneck",
+        "word": "bottleneck",
+        "ipa": "/ˈbɒtlnek/",
+        "pos": "іменник",
+        "example": "The database might have been the bottleneck.",
+        "uk": "вузьке місце, що сповільнює процес",
+        "collocation": "a performance bottleneck",
+        "exampleUk": "Можливо, вузьким місцем була база даних.",
+        "collocationUk": "вузьке місце продуктивності"
+      },
+      {
+        "id": "it-rollback",
+        "word": "roll back",
+        "ipa": "/ˌrəʊl ˈbæk/",
+        "pos": "фразове дієслово",
+        "example": "We should have rolled back the release straight away.",
+        "uk": "відкотити, повернути попередню версію",
+        "collocation": "roll back a change",
+        "exampleUk": "Нам слід було одразу відкотити реліз.",
+        "collocationUk": "відкотити зміну"
+      },
+      {
+        "id": "it-scalable",
+        "word": "scalable",
+        "ipa": "/ˈskeɪləbl/",
+        "pos": "прикметник",
+        "example": "If the design were more scalable, we wouldn't need a new cluster.",
+        "uk": "масштабований",
+        "collocation": "a scalable solution",
+        "exampleUk": "Якби архітектура була масштабованішою, нам не знадобився б новий кластер.",
+        "collocationUk": "масштабоване рішення"
+      },
+      {
+        "id": "it-troubleshoot",
+        "word": "troubleshoot",
+        "ipa": "/ˈtrʌblʃuːt/",
+        "pos": "дієслово",
+        "example": "It took us three hours to troubleshoot the network.",
+        "uk": "шукати й усувати несправності",
+        "collocation": "troubleshoot an issue",
+        "exampleUk": "Ми три години шукали й усували проблему в мережі.",
+        "collocationUk": "усувати проблему"
+      },
+      {
+        "id": "it-thorough",
+        "word": "thorough",
+        "ipa": "/ˈθʌrə/",
+        "pos": "прикметник",
+        "example": "A more thorough review would have caught the bug.",
+        "uk": "ретельний, ґрунтовний",
+        "collocation": "a thorough review",
+        "exampleUk": "Ретельніша перевірка виявила б помилку.",
+        "collocationUk": "ретельна перевірка"
+      },
+      {
+        "id": "it-legacy",
+        "word": "legacy",
+        "ipa": "/ˈleɡəsi/",
+        "pos": "прикметник / іменник",
+        "example": "Nobody wants to touch the legacy code.",
+        "uk": "успадкований, застарілий; спадок",
+        "collocation": "a legacy system",
+        "exampleUk": "Ніхто не хоче чіпати успадкований код.",
+        "collocationUk": "успадкована система"
+      }
+    ]
+  },
+  {
+    "id": "meetings",
+    "title": "Meetings",
+    "subtitleUk": "Обговорення й домовленості",
+    "cards": [
+      {
+        "id": "meet-postpone",
+        "word": "postpone",
+        "ipa": "/pəˈspəʊn/",
+        "pos": "дієслово",
+        "example": "If the client agreed, we would postpone the launch.",
+        "uk": "відкласти на пізніше",
+        "collocation": "postpone a meeting",
+        "exampleUk": "Якби клієнт погодився, ми б відклали запуск.",
+        "collocationUk": "перенести зустріч"
+      },
+      {
+        "id": "meet-overlook",
+        "word": "overlook",
+        "ipa": "/ˌəʊvəˈlʊk/",
+        "pos": "дієслово",
+        "example": "We may have overlooked an important detail.",
+        "uk": "не помітити, пропустити",
+        "collocation": "overlook a detail",
+        "exampleUk": "Можливо, ми не помітили важливої деталі.",
+        "collocationUk": "пропустити деталь"
+      },
+      {
+        "id": "meet-feasible",
+        "word": "feasible",
+        "ipa": "/ˈfiːzəbl/",
+        "pos": "прикметник",
+        "example": "Is it feasible to finish by Friday?",
+        "uk": "здійсненний, реальний для виконання",
+        "collocation": "a feasible plan",
+        "exampleUk": "Чи реально закінчити до п'ятниці?",
+        "collocationUk": "здійсненний план"
+      },
+      {
+        "id": "meet-agenda",
+        "word": "agenda",
+        "ipa": "/əˈdʒendə/",
+        "pos": "іменник",
+        "example": "You should have sent the agenda in advance.",
+        "uk": "порядок денний",
+        "collocation": "on the agenda",
+        "exampleUk": "Тобі слід було надіслати порядок денний заздалегідь.",
+        "collocationUk": "на порядку денному"
+      },
+      {
+        "id": "meet-clarify",
+        "word": "clarify",
+        "ipa": "/ˈklærəfaɪ/",
+        "pos": "дієслово",
+        "example": "Could you clarify what you mean by “ready”?",
+        "uk": "уточнити, роз'яснити",
+        "collocation": "clarify a point",
+        "exampleUk": "Чи не могли б ви уточнити, що маєте на увазі під «готово»?",
+        "collocationUk": "уточнити момент"
+      },
+      {
+        "id": "meet-tradeoff",
+        "word": "trade-off",
+        "ipa": "/ˈtreɪd ɒf/",
+        "pos": "іменник",
+        "example": "There is always a trade-off between speed and quality.",
+        "uk": "компроміс, де чимось поступаються",
+        "collocation": "a trade-off between A and B",
+        "exampleUk": "Завжди доводиться шукати компроміс між швидкістю та якістю.",
+        "collocationUk": "компроміс між А і Б"
+      },
+      {
+        "id": "meet-tentative",
+        "word": "tentative",
+        "ipa": "/ˈtentətɪv/",
+        "pos": "прикметник",
+        "example": "Let's set a tentative date and confirm it tomorrow.",
+        "uk": "попередній, ще не остаточний",
+        "collocation": "a tentative date",
+        "exampleUk": "Призначмо попередню дату й підтвердьмо її завтра.",
+        "collocationUk": "попередня дата"
+      },
+      {
+        "id": "meet-consensus",
+        "word": "consensus",
+        "ipa": "/kənˈsensəs/",
+        "pos": "іменник",
+        "example": "We would have reached a consensus if everyone had come.",
+        "uk": "згода, спільна думка",
+        "collocation": "reach a consensus",
+        "exampleUk": "Ми б дійшли згоди, якби всі прийшли.",
+        "collocationUk": "дійти згоди"
+      }
+    ]
+  },
+  {
+    "id": "everyday",
+    "title": "Everyday life",
+    "subtitleUk": "Щоденні ситуації",
+    "cards": [
+      {
+        "id": "day-errand",
+        "word": "errand",
+        "ipa": "/ˈerənd/",
+        "pos": "іменник",
+        "example": "She might have gone out to run some errands.",
+        "uk": "дрібна справа поза домом",
+        "collocation": "run errands",
+        "exampleUk": "Можливо, вона вийшла у своїх дрібних справах.",
+        "collocationUk": "виконувати дрібні справи"
+      },
+      {
+        "id": "day-afford",
+        "word": "afford",
+        "ipa": "/əˈfɔːd/",
+        "pos": "дієслово",
+        "example": "If we could afford it, we would move to the coast.",
+        "uk": "дозволити собі (за коштами чи часом)",
+        "collocation": "can't afford to do sth",
+        "exampleUk": "Якби ми могли собі це дозволити, то переїхали б на узбережжя.",
+        "collocationUk": "не могти собі щось дозволити"
+      },
+      {
+        "id": "day-reliable",
+        "word": "reliable",
+        "ipa": "/rɪˈlaɪəbl/",
+        "pos": "прикметник",
+        "example": "If my car were more reliable, I would drive to Lviv.",
+        "uk": "надійний",
+        "collocation": "a reliable source",
+        "exampleUk": "Якби моє авто було надійнішим, я б поїхав ним до Львова.",
+        "collocationUk": "надійне джерело"
+      },
+      {
+        "id": "day-nuisance",
+        "word": "nuisance",
+        "ipa": "/ˈnjuːsns/",
+        "pos": "іменник",
+        "example": "It's a nuisance, but we'll have to start again.",
+        "uk": "прикрість, те, що дратує",
+        "collocation": "What a nuisance!",
+        "exampleUk": "Це прикро, але доведеться почати спочатку.",
+        "collocationUk": "Яка прикрість!"
+      },
+      {
+        "id": "day-reluctant",
+        "word": "reluctant",
+        "ipa": "/rɪˈlʌktənt/",
+        "pos": "прикметник",
+        "example": "He was reluctant to admit that he had made a mistake.",
+        "uk": "неохочий, який вагається",
+        "collocation": "reluctant to do sth",
+        "exampleUk": "Він не хотів визнавати, що помилився.",
+        "collocationUk": "неохоче щось робити"
+      },
+      {
+        "id": "day-putoff",
+        "word": "put off",
+        "ipa": "/ˌpʊt ˈɒf/",
+        "pos": "фразове дієслово",
+        "example": "I shouldn't have put off the dentist appointment.",
+        "uk": "відкладати, зволікати",
+        "collocation": "put off doing sth",
+        "exampleUk": "Не варто було мені відкладати візит до стоматолога.",
+        "collocationUk": "відкладати якусь справу"
+      },
+      {
+        "id": "day-commute",
+        "word": "commute",
+        "ipa": "/kəˈmjuːt/",
+        "pos": "іменник / дієслово",
+        "example": "If I lived closer, my commute would take ten minutes.",
+        "uk": "дорога на роботу; їздити на роботу",
+        "collocation": "a long commute",
+        "exampleUk": "Якби я жив ближче, дорога на роботу займала б десять хвилин.",
+        "collocationUk": "довга дорога на роботу"
+      },
+      {
+        "id": "day-regret",
+        "word": "regret",
+        "ipa": "/rɪˈɡret/",
+        "pos": "дієслово / іменник",
+        "example": "I regret not learning to drive when I was younger.",
+        "uk": "шкодувати; жаль",
+        "collocation": "regret doing sth",
+        "exampleUk": "Шкодую, що не навчився водити, коли був молодшим.",
+        "collocationUk": "шкодувати про зроблене"
+      }
+    ]
+  }
+]
