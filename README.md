@@ -18,16 +18,17 @@ npm run preview   # перегляд production-збірки
 
 Service worker є лише у production-збірці, тому офлайн-режим перевіряй через `npm run preview`.
 
-## Деплой на Cloudflare Pages
+## Деплой на Cloudflare
 
-Підключи репозиторій: Workers & Pages → Create → Pages → Connect to Git.
+Сайт: https://english-grammar-trainer.iboobel.workers.dev
+
+Це Cloudflare Worker, який лише віддає статичні файли з `dist/`. Він підключений до цього репозиторію: Workers & Pages → `english-grammar-trainer` → Settings → Build.
 
 - Production branch: `main`
 - Build command: `npm run build`
-- Build output directory: `dist`
 - Root directory: порожньо
 
-Версію Node.js задає `.node-version`. Кожен push у `main` оновлює сайт.
+Версію Node.js задає `.node-version`. Теку `dist/` можна так само розмістити на Cloudflare Pages (Build output directory: `dist`).
 
 Або завантаж готову теку `dist/` вручну. Застосунок має лежати в корені домену: шляхи до файлів абсолютні. Для service worker потрібен HTTPS (`localhost` працює без нього).
 
