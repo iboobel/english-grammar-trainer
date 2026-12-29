@@ -1,0 +1,6 @@
+{
+  // Cloudflare Workers: static files only, no server code.
+  "name": "english-grammar-trainer",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist" }
+}
